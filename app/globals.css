@@ -1,26 +1,133 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+
+  /* Overriding Slate scale to flip dark-theme layout to light mode */
+  --color-slate-50: #FAF9F6;
+  --color-slate-100: #0B1B3D;
+  --color-slate-200: #1B2E4E;
+  --color-slate-300: #2C405E;
+  --color-slate-400: #4A5D78;
+  --color-slate-500: #6B7C96;
+  --color-slate-600: #8C9BB3;
+  --color-slate-700: #BDC6D4;
+  --color-slate-800: #DCE2EB;
+  --color-slate-900: #F1F4F9;
+  --color-slate-950: #FAFAFC;
+
+  /* Overriding Blue scale to map blue accents to Navy Blue */
+  --color-blue-50: #F0F4FC;
+  --color-blue-100: #D9E2F8;
+  --color-blue-200: #B3C5F2;
+  --color-blue-300: #8AA4EC;
+  --color-blue-400: #5C7EE5;
+  --color-blue-500: #2F56D2;
+  --color-blue-600: #0A192F; /* Classic Deep Navy */
+  --color-blue-700: #061122;
+  --color-blue-800: #040A15;
+  --color-blue-900: #02050B;
+  --color-blue-950: #010206;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  /* Light mode (Snow White and Navy Blue) */
+  --background: 210 40% 98%; /* Snow White: #FAFBFD */
+  --foreground: 217.6 66.2% 11%; /* Navy Blue: #0B1B3D */
+
+  --card: 0 0% 100%; /* Pure White */
+  --card-foreground: 217.6 66.2% 11%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 217.6 66.2% 11%;
+
+  --primary: 217.6 66.2% 11%; /* Navy Blue */
+  --primary-foreground: 210 40% 98%; /* Snow White */
+
+  --secondary: 217 30% 92%; /* Soft Ice Blue */
+  --secondary-foreground: 217.6 66.2% 11%;
+
+  --muted: 214 32% 91%;
+  --muted-foreground: 215 16% 47%;
+
+  --accent: 214 32% 91%;
+  --accent-foreground: 217.6 66.2% 11%;
+
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 217.6 66.2% 11%;
+
+  --radius: 0.75rem;
+}
+
+/* Custom CSS Scrollbar and Transitions */
+* {
+  border-color: hsl(var(--border) / 0.5);
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--muted)) transparent;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Glassmorphism Classes */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(11, 27, 61, 0.08);
+}
+
+.glass-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(241, 245, 249, 0.8));
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(11, 27, 61, 0.08);
+  box-shadow: 0 10px 15px -3px rgba(11, 27, 61, 0.03), 0 4px 6px -4px rgba(11, 27, 61, 0.03);
+}
+
+/* Gradients */
+.bg-gradient-radial {
+  background-image: radial-gradient(var(--tw-gradient-stops));
+}
+
+/* Animation Utilities */
+.animate-glow {
+  box-shadow: 0 0 15px rgba(10, 25, 47, 0.08);
+}
+.animate-glow-green {
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
+}
+
+/* ── Admin Command Center Cards ────────────────────────────── */
+.admin-card {
+  background: linear-gradient(135deg, rgba(13,17,23,0.95) 0%, rgba(10,13,18,0.98) 100%);
+  border: 1px solid rgba(245, 158, 11, 0.12);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.4), inset 0 1px 0 rgba(245,158,11,0.06);
+  backdrop-filter: blur(8px);
 }

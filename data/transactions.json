@@ -1,0 +1,66 @@
+[
+  {
+    "_id": "inv23txn01",
+    "createdAt": "2026-07-04T03:00:00.000Z",
+    "updatedAt": "2026-07-04T03:00:00.000Z",
+    "userId": "inv23user1",
+    "type": "deposit",
+    "amount": 1500,
+    "status": "completed",
+    "description": "Investment in Basic Plan",
+    "reference": "INV-INITIAL1500",
+    "processedAt": "2026-07-04T03:00:00.000Z"
+  },
+  {
+    "_id": "ua643mtln",
+    "createdAt": "2026-07-04T04:06:32.543Z",
+    "updatedAt": "2026-07-04T04:06:32.543Z",
+    "userId": "596q4wvcj",
+    "type": "deposit",
+    "amount": 1500,
+    "status": "completed",
+    "description": "Admin manual monetary adjust. Bal: $1500, Profit: $2000, Deposited: $1500, Withdrawn: $0",
+    "reference": "ADJ-V3UEMOJFH6",
+    "processedAt": "2026-07-04T04:06:32.543Z"
+  },
+  {
+    "_id": "xcgchqi3k",
+    "createdAt": "2026-07-04T04:37:32.863Z",
+    "updatedAt": "2026-07-04T04:37:32.863Z",
+    "userId": "inv23user1",
+    "type": "deposit",
+    "amount": 0,
+    "status": "completed",
+    "description": "Admin manual monetary adjust. Bal: $1500, Profit: $0, Deposited: $1500, Withdrawn: $0",
+    "reference": "ADJ-OYIR_ZYDYQ",
+    "processedAt": "2026-07-04T04:37:32.862Z"
+  },
+  {
+    "_id": "je6kd44dk",
+    "createdAt": "2026-07-04T21:36:09.384Z",
+    "updatedAt": "2026-07-04T21:36:09.384Z",
+    "userId": "nj7md2yy7",
+    "type": "deposit",
+    "amount": 1500,
+    "status": "completed",
+    "description": "Admin manual monetary adjust. Bal: $1500, Profit: $15000, Deposited: $1500, Withdrawn: $0",
+    "reference": "ADJ-OEFG3M89EX",
+    "processedAt": "2026-07-04T21:36:09.383Z"
+  },
+  {
+    "_id": "h6icfmyek",
+    "createdAt": "2026-07-04T21:46:21.441Z",
+    "updatedAt": "2026-07-04T21:46:21.441Z",
+    "userId": "nj7md2yy7",
+    "type": "deposit",
+    "amount": 100,
+    "status": "completed",
+    "description": "Investment in VIP Plan (Admin created)",
+    "reference": "INV-XVIQLYIOGU",
+    "processedAt": "2026-07-04T21:46:21.409Z",
+    "metadata": {
+      "investmentId": "xe0q6jdr3",
+      "planId": "vip"
+    }
+  }
+]

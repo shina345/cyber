@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "inv23inv01",
+    "createdAt": "2026-07-04T03:00:00.000Z",
+    "updatedAt": "2026-07-04T05:00:20.904Z",
+    "userId": "inv23user1",
+    "planId": "premium",
+    "planName": "Premium Plan",
+    "principal": 150000,
+    "currentValue": 150000,
+    "totalProfit": 0,
+    "rate": 2.1,
+    "status": "active",
+    "compounding": false,
+    "lastProfitAt": "2026-07-04T03:00:00.000Z",
+    "nextProfitAt": "2026-07-06T03:00:00.000Z",
+    "startDate": "2026-07-04T03:00:00.000Z",
+    "profitCycles": 0
+  },
+  {
+    "_id": "xe0q6jdr3",
+    "createdAt": "2026-07-04T21:46:21.411Z",
+    "updatedAt": "2026-07-04T21:46:21.411Z",
+    "userId": "nj7md2yy7",
+    "planId": "vip",
+    "planName": "VIP Plan",
+    "principal": 100,
+    "currentValue": 100,
+    "totalProfit": 0,
+    "rate": 3,
+    "status": "active",
+    "compounding": false,
+    "lastProfitAt": "2026-07-04T21:46:21.409Z",
+    "nextProfitAt": "2026-07-06T21:46:21.409Z",
+    "startDate": "2026-07-04T21:46:21.409Z",
+    "profitCycles": 0
+  }
+]
